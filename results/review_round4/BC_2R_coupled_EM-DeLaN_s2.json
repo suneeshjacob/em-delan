@@ -1,0 +1,58 @@
+{
+ "task": "BC",
+ "system": "2R",
+ "trans": "coupled",
+ "method": "EM-DeLaN",
+ "seed": 2,
+ "train_time": 60.70973825454712,
+ "nparams": 8976,
+ "centred_0.2s": {
+  "nrmse_x": 0.2037329893854932,
+  "nrmse_xd": 1.3956909327157618,
+  "nrmse_i": 1.7162179991050919,
+  "diverged": 0.0,
+  "windows": 192,
+  "H": 200
+ },
+ "centred_1s": {
+  "nrmse_x": 0.6639785647751821,
+  "nrmse_xd": 1.5980031029043245,
+  "nrmse_i": 1.7991222707291983,
+  "diverged": 0.0,
+  "windows": 32,
+  "H": 1000
+ },
+ "centred_full": {
+  "nrmse_x": 0.8492764536735534,
+  "nrmse_xd": 1.6714124295437796,
+  "nrmse_i": 1.8627436373396837,
+  "diverged": 0.0,
+  "windows": 4,
+  "H": 4961
+ },
+ "causal_0.2s": {
+  "nrmse_x": 0.38859774515947304,
+  "nrmse_xd": 2.019960045065993,
+  "nrmse_i": 4.442674065166337,
+  "diverged": 0.0,
+  "windows": 192,
+  "H": 200
+ },
+ "causal_1s": {
+  "nrmse_x": 0.7430575577343447,
+  "nrmse_xd": 1.7418311611536046,
+  "nrmse_i": 2.5494194157351324,
+  "diverged": 0.0,
+  "windows": 32,
+  "H": 1000
+ },
+ "causal_full": {
+  "nrmse_x": 0.8579464930909134,
+  "nrmse_xd": 1.6991325081142126,
+  "nrmse_i": 1.9347416277218181,
+  "diverged": 0.0,
+  "windows": 4,
+  "H": 4961
+ },
+ "time": 147.0360028743744
+}

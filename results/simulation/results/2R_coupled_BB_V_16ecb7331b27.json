@@ -1,0 +1,42 @@
+{
+ "cfg": {
+  "system": "2R",
+  "trans": "coupled",
+  "method": "BB",
+  "sensing": "V",
+  "seed": 4,
+  "anchor": "all",
+  "relgain": true,
+  "collocation": true,
+  "q_abs": 0.0005,
+  "i_rel": 0.01,
+  "tau_e_ms": 2.0,
+  "freq_init_scale": 0.5,
+  "iters": 3000,
+  "h_I": 10
+ },
+ "train_time": 40.00447630882263,
+ "nparams": 8898,
+ "roll_id": {
+  "nrmse_x": 0.8817154531687923,
+  "nrmse_xd": 6.6151792123848665,
+  "nrmse_i": NaN,
+  "nrmse_i_joint": null,
+  "diverged": 0.0
+ },
+ "roll_time": 3.189251661300659,
+ "roll_freq": {
+  "nrmse_x": 1.6751752630835628,
+  "nrmse_xd": 7.1648768537769625,
+  "nrmse_i": NaN,
+  "nrmse_i_joint": null,
+  "diverged": 0.0
+ },
+ "roll_range": {
+  "nrmse_x": 1.1636903229510005,
+  "nrmse_xd": 7.056351873145029,
+  "nrmse_i": NaN,
+  "nrmse_i_joint": null,
+  "diverged": 0.0
+ }
+}

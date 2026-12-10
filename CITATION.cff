@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the paper."
+title: "EM-DeLaN: electromechanical deep Lagrangian networks for voltage-driven manipulators (code and data)"
+authors:
+  - family-names: Jacob
+    given-names: Akkarapakam Suneesh
+    affiliation: "Vellore Institute of Technology, Chennai, India"
+  - family-names: Chakraborty
+    given-names: Arindam
+    affiliation: "SASTRA Deemed University, Thanjavur, India"
+  - family-names: Murugan
+    given-names: Oorappan G
+    affiliation: "KGiSL Institute of Technology, Coimbatore, India"
+  - family-names: K
+    given-names: Arun
+    affiliation: "SASTRA Deemed University, Thanjavur, India"
+license: MIT
+date-released: 2026-12-09

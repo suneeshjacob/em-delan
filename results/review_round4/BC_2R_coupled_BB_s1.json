@@ -1,0 +1,58 @@
+{
+ "task": "BC",
+ "system": "2R",
+ "trans": "coupled",
+ "method": "BB",
+ "seed": 1,
+ "train_time": 14.548845529556274,
+ "nparams": 8898,
+ "centred_0.2s": {
+  "nrmse_x": 0.844588305122267,
+  "nrmse_xd": 6.514515145131272,
+  "nrmse_i": null,
+  "diverged": 0.0,
+  "windows": 192,
+  "H": 200
+ },
+ "centred_1s": {
+  "nrmse_x": 2.6450275186248353,
+  "nrmse_xd": 6.629500398921525,
+  "nrmse_i": null,
+  "diverged": 0.0,
+  "windows": 32,
+  "H": 1000
+ },
+ "centred_full": {
+  "nrmse_x": 3.539387086750428,
+  "nrmse_xd": 6.705921661527057,
+  "nrmse_i": null,
+  "diverged": 0.0,
+  "windows": 4,
+  "H": 4961
+ },
+ "causal_0.2s": {
+  "nrmse_x": 0.8448627175420976,
+  "nrmse_xd": 6.492375700961634,
+  "nrmse_i": null,
+  "diverged": 0.0,
+  "windows": 192,
+  "H": 200
+ },
+ "causal_1s": {
+  "nrmse_x": 2.649772499615519,
+  "nrmse_xd": 6.633989410377715,
+  "nrmse_i": null,
+  "diverged": 0.0,
+  "windows": 32,
+  "H": 1000
+ },
+ "causal_full": {
+  "nrmse_x": 3.544360427145712,
+  "nrmse_xd": 6.70135556795768,
+  "nrmse_i": null,
+  "diverged": 0.0,
+  "windows": 4,
+  "H": 4961
+ },
+ "time": 27.16067409515381
+}
