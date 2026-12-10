@@ -4,7 +4,7 @@ Code, data and results for the paper
 
 > A. S. Jacob, A. Chakraborty, O. G. Murugan, A. K, "Electromechanical deep Lagrangian networks for voltage-driven
 > manipulators with unknown transmissions: identification from motor voltages and encoders, time-scale analysis and
-> applications", submitted to *Mechatronics*, 2026.
+> applications", planned to be submitted to *Mechatronics*, 2026.
 
 EM-DeLaN identifies a voltage-driven manipulator (DC motors, unknown transmissions, no current sensors) from motor
 voltages and encoder readings only. The mechanical dynamics are a deep Lagrangian network, the windings follow the
