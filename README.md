@@ -1,10 +1,12 @@
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25072208.svg)](https://doi.org/10.5281/zenodo.25072208)
+
 # EM-DeLaN: electromechanical deep Lagrangian networks for voltage-driven manipulators
 
 Code, data and results for the paper
 
 > A. S. Jacob, A. Chakraborty, O. G. Murugan, A. K, "Electromechanical deep Lagrangian networks for voltage-driven
 > manipulators with unknown transmissions: identification from motor voltages and encoders, time-scale analysis and
-> applications", planned to be submitted to *Mechatronics*, 2026.
+> applications", submitted to *Mechatronics*, 2026.
 
 EM-DeLaN identifies a voltage-driven manipulator (DC motors, unknown transmissions, no current sensors) from motor
 voltages and encoder readings only. The mechanical dynamics are a deep Lagrangian network, the windings follow the
@@ -82,7 +84,7 @@ Code: MIT licence (`LICENSE`). Data and results: CC BY 4.0 (`LICENSE-data`).
 
 ## Citation
 
-See `CITATION.cff`. Please cite the paper once published.
+See `CITATION.cff`. Code and data (v1.0): https://doi.org/10.5281/zenodo.25072208. Please also cite the paper once published.
 
 ## Contact
 

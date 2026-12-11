@@ -14,5 +14,7 @@ authors:
   - family-names: K
     given-names: Arun
     affiliation: "SASTRA Deemed University, Thanjavur, India"
+doi: 10.5281/zenodo.25072208
+repository-code: "https://github.com/suneeshjacob/em-delan"
 license: MIT
 date-released: 2026-12-09
