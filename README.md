@@ -9,7 +9,7 @@ Code, data and results for the paper
 > applications", submitted to *Mechatronics*, 2026.
 
 EM-DeLaN identifies a voltage-driven manipulator (DC motors, unknown transmissions, no current sensors) from motor
-voltages and encoder readings only. The mechanical dynamics are a deep Lagrangian network, the windings follow the
+voltages and encoder readings, without current labels in training. The mechanical dynamics are a deep Lagrangian network, the windings follow the
 DC-motor equations, and the gearbox efficiencies are relative torque gains. The current implied by the learned inverse
 dynamics replaces the measured current in an integral form of the winding equation.
 
@@ -26,6 +26,8 @@ no deep-learning framework or GPU is needed.
 | `hardware/identification/` | Identification on the SO-101 recordings (Section 8): data pipeline, training, evaluation, summary and figure |
 | `hardware/data/` | SO-101 recordings: excitation runs 1-3, cold/warm repetitions, warm-up, stall tests |
 | `review_round4/` | Loss-scaling test of the gain bias, long and causal rollouts, history-based baseline (Sections 6.2 and 6.6) |
+| `hardware/identification/round5/` | SO-101 comparisons with QS-DeLaN with a learnable voltage filter and with history-based networks (Section 8.3) |
+| `simulation/equivalence_check.py` | Numerical check of the equivalence transformations of Proposition 3 (Supplementary file S1, Section S7) |
 | `results/` | Per-seed results (JSON) behind all tables of the paper and of Supplementary file S1 |
 
 ## Requirements
@@ -52,6 +54,17 @@ Variants: `EM`, `QS` (back-EMF constants learned), `EMd`, `QSd` (data sheet), `E
 
 **Review experiments (round 4).** `python review_round4/round4.py simulation OUT all 16`.
 
+**Hardware comparisons (round 5).** From `hardware/identification/round5/` (with `ad.py`, `nets.py`, `emrhpn.py` and
+`so101_ident.py` from `hardware/identification/` beside `round5.py`):
+
+    python round5.py ../../data OUT 1 EMd,QSd,QSFd,H5,H10 3000   # seed 1
+    python summarize5.py OUT 3000
+
+`QSFd`, `QSFk`: QS-DeLaN with a learnable first-order filter on the voltage; `H5`, `H10`: history-based networks
+(9.2 ms and 36.8 ms of history). Results of 10 seeds: `results/hardware/round5/`.
+
+**Equivalence check (Supplementary file S1, Section S7).** `python simulation/equivalence_check.py`.
+
 ## SO-101 data format
 
 Each `excite_*.npz`, `cold_s1.npz`, `warm_s1.npz` and `warmup.npz` holds, for joints 1-6 (columns):
@@ -71,7 +84,10 @@ plus the goal parameters (`P0`, `A`, `lo`, `hi`, `ids`) and a `*_meta.json` file
 (`stall_*.npy`) have the columns: duty cap (%), direction, motion (counts), speed, duty, supply voltage (V),
 supply current (A), temperature (deg C).
 
-Winding resistances from the cold stall tests (joints 1-5): 3.60, 3.75, 3.59, 3.91, 3.71 ohm.
+Effective resistances of the servos from the cold stall tests (joints 1-5): 3.60, 3.75, 3.59, 3.91, 3.71 ohm
+(the specification gives a motor terminal resistance of 1.0 ohm; the effective values include the driver).
+The manufacturer's memory table calls register 69 the phase current; the stall data, which grow with the square of
+the duty cycle, are consistent with a supply current, and the register is treated as such.
 
 ## Safety note for the probe
 
@@ -84,7 +100,7 @@ Code: MIT licence (`LICENSE`). Data and results: CC BY 4.0 (`LICENSE-data`).
 
 ## Citation
 
-See `CITATION.cff`. Code and data (v1.0): https://doi.org/10.5281/zenodo.25072208. Please also cite the paper once published.
+See `CITATION.cff`. Code and data (all versions): https://doi.org/10.5281/zenodo.25072208. Please also cite the paper once published.
 
 ## Contact
 
